@@ -1,0 +1,14 @@
+seed: 42
+
+data:
+  raw_path: data/raw/train.csv
+  processed_path: data/processed/cleaned.csv
+
+association:
+  min_support: 0.005   # hoặc 0.003 nếu vẫn lỗi
+  min_confidence: 0.3
+clustering:
+  n_clusters: 4
+
+model:
+  test_size: 0.2
